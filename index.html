@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GramFit Tounsi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand">
+      <h1>GramFit Tounsi - Healthy Menu</h1>
+    </div>
+    <nav class="main-nav">
+      <a href="#products">Mekletna</a>
+      <a href="#cart-section">El 9offa</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- PRODUITS -->
+  <section id="products" class="section">
+    <h2 class="section-title">Mekletna</h2>
+    <div id="product-list" class="grid"></div>
+  </section>
+
+  <!-- PANIER -->
+  <aside id="cart-section" class="cart-panel">
+    <h2>El 9offa</h2>
+    <div id="cart-items"></div>
+    <div id="cart-summary" class="cart-summary"></div>
+    <button id="open-order-btn" class="btn primary" onclick="openOrder()">Ekmandi</button>
+    <button class="btn secondary" onclick="clearCart()">Faragh el 9offa</button>
+  </aside>
+
+  <!-- FORMULAIRE COMMANDE -->
+  <section id="order-section" class="order-section" style="display:none;">
+    <h2>3adi commande</h2>
+    <form id="order-form">
+      <label>Nom :</label>
+      <input type="text" id="cust-name" required>
+
+      <label>Téléphone :</label>
+      <input type="text" id="cust-phone" required>
+
+      <label>Ville :</label>
+      <select id="cust-city" required>
+        <option value="">-- Choisissez --</option>
+        <option value="Tunis">Tunis</option>
+        <option value="Sousse">Sousse</option>
+        <option value="Sfax">Sfax</option>
+        <option value="Autre">Autre</option>
+      </select>
+      <input id="cust-city-other" type="text" placeholder="Entrez votre ville" style="display:none" />
+
+      <label>Adresse :</label>
+      <input type="text" id="cust-address" required>
+
+      <button type="submit" class="btn primary">Confirmer la commande</button>
+    </form>
+  </section>
+
+  <!-- FACTURE -->
+  <section id="invoice" class="invoice" style="display:none;"></section>
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="year"></span> GramFit Tounsi</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
